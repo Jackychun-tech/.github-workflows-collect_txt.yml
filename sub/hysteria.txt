@@ -1,21 +1,25 @@
-hysteria://5.83.129.90:54177?alpn=h3&auth_str=dongtaiwang.com&downmbps=1000&obfsParam=&protocol=udp&insecure=1&peer=apple.com&upmbps=500#%F0%9F%87%A9%F0%9F%87%AA%20%7C%20%40WhiteDNS%20%7C%20DE501%7C2.0MB%2Fs%7CGPT%E2%81%BA-DE%7CCL-DE%7CSP-DE
-hysteria://dongtaiwang.com@38.6.222.130:11008?upmbps=11&downmbps=55&security=tls&sni=bing.com&insecure=1&alpn=h3#%5BOpenRay%5D%20%F0%9F%87%BA%F0%9F%87%B8US-533
-hysteria://dongtaiwang.com@38.6.222.131:11008?upmbps=11&downmbps=55&security=tls&sni=bing.com&insecure=1&alpn=h3#%5BOpenRay%5D%20%F0%9F%87%BA%F0%9F%87%B8US-735
-hysteria://dongtaiwang.com@38.6.222.132:11008?upmbps=11&downmbps=55&security=tls&sni=bing.com&insecure=1&alpn=h3#%5BOpenRay%5D%20%F0%9F%87%BA%F0%9F%87%B8US-382
-hysteria://dongtaiwang.com@62.210.28.175:24667?upmbps=11&downmbps=55&security=tls&sni=bing.com&insecure=1&alpn=h3#%5BOpenRay%5D%20%F0%9F%87%AB%F0%9F%87%B7FR-125
-hysteria://dongtaiwang.com@62.210.124.132:24667?upmbps=11&downmbps=55&security=tls&sni=bing.com&insecure=1&alpn=h3#%5BOpenRay%5D%20%F0%9F%87%AB%F0%9F%87%B7FR-123
-hysteria://dongtaiwang.com@137.175.82.41:20022?upmbps=11&downmbps=55&security=tls&sni=bing.com&insecure=1&alpn=h3#%5BOpenRay%5D%20%F0%9F%87%BA%F0%9F%87%B8US-615
-hysteria://dongtaiwang.com@137.175.82.42:20022?upmbps=20&downmbps=20&security=tls&sni=bing.com&insecure=1&alpn=h3#0057 | 🇺🇸 United States | [738ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hysteria://dongtaiwang.com@137.175.82.43:20022?upmbps=20&downmbps=20&security=tls&sni=bing.com&insecure=1&alpn=h3#%5BOpenRay%5D%20%F0%9F%87%BA%F0%9F%87%B8US-497
-hysteria://dongtaiwang.com@137.175.82.44:20022?upmbps=11&downmbps=55&security=tls&insecure=1&alpn=h3#%5BOpenRay%5D%20%F0%9F%87%BA%F0%9F%87%B8US-827
-hysteria://dongtaiwang.com@137.175.82.44:20022?upmbps=11&downmbps=55&security=tls&sni=bing.com&insecure=1&alpn=h3#%5BOpenRay%5D%20%F0%9F%87%BA%F0%9F%87%B8US-150
-hysteria://dongtaiwang.com@163.172.117.163:36699?upmbps=11&downmbps=55&security=tls&sni=bing.com&insecure=1&alpn=h3#%5BOpenRay%5D%20%F0%9F%87%AB%F0%9F%87%B7FR-130
-hysteria://198.200.57.142:22335/?insecure=1&auth=github.com/Alvin9999-newpac/fanqiang&upmbps=11&downmbps=55&alpn=h3#%5BOpenRay%5D%20%F0%9F%87%BA%F0%9F%87%B8US-399
-hysteria://github.com%2FAlvin9999-newpac%2Ffanqiang@198.200.57.142:22335?upmbps=11&downmbps=55&security=tls&sni=bing.com&insecure=1&alpn=h3#%5BOpenRay%5D%20%F0%9F%87%BA%F0%9F%87%B8US-1115
-hysteria://198.200.57.142:22335?insecure=1&auth=github.com/Alvin9999-newpac/fanqiang&upmbps=11&downmbps=55&alpn=h3#0100 | 🇺🇸 United States | [1294ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hysteria://62.210.124.132:24667?alpn=h3&auth=dongtaiwang.com&downmbps=55&protocol=udp&insecure=1&upmbps=11&x_toolall-mihomo=true&udp=true#0036 | 🇫🇷 France | [371ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hysteria://62.210.124.132:24667?alpn=h3&auth_str=dongtaiwang.com&downmbps=55&obfsParam=&protocol=udp&insecure=1&peer=62.210.124.132&sub_tag=K001-260618&upmbps=11&udp=true&disable_sni=true#0001 | 🇫🇷 France | [318ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hysteria://62.210.28.175:24667?alpn=h3&auth=dongtaiwang.com&downmbps=55&password=dongtaiwang.com&servername=bing.com&insecure=1&peer=bing.com&sub_tag=R002-260618&upmbps=11&x_toolall-mihomo=true&udp=true#0008 | 🇫🇷 France | [319ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hysteria://62.210.70.191:24667?alpn=h3&auth=dongtaiwang.com&auth_str=dongtaiwang.com&downmbps=50&insecure=1&sub_tag=P002-260618&upmbps=10&udp=true#0043 | 🇫🇷 France | [416ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hysteria://62.210.70.191:24667?alpn=h3&auth=dongtaiwang.com&downmbps=55%20Mbps&protocol=udp&insecure=1&peer=bing.com&sub_tag=P002-260618&upmbps=11%20Mbps&udp=true#0029 | 🇫🇷 France | [370ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hysteria://62.210.70.191:24667?alpn=h3&auth_str=dongtaiwang.com&downmbps=50&obfsParam=&insecure=1&peer=62.210.70.191&upmbps=10&udp=true&disable_sni=true#0022 | 🇫🇷 France | [331ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hysteria://dongtaiwang.com@5.83.129.90:54177?upmbps=11&downmbps=55&security=tls&sni=apple.com&insecure=1&alpn=h3#%F0%9F%87%A9%F0%9F%87%AA_DE_%E5%BE%B7%E5%9B%BD_IPV4
+hysteria://dongtaiwang.com@38.6.222.130:11008?upmbps=11&downmbps=55&security=tls&sni=bing.com&insecure=1&alpn=h3#%5BOpenRay%5D%20%F0%9F%87%BA%F0%9F%87%B8US-509
+hysteria://dongtaiwang.com@38.6.222.131:11008?upmbps=11&downmbps=55&security=tls&sni=bing.com&insecure=1&alpn=h3#%5BOpenRay%5D%20%F0%9F%87%BA%F0%9F%87%B8US-698
+hysteria://dongtaiwang.com@38.6.222.132:11008?upmbps=11&downmbps=55&security=tls&sni=bing.com&insecure=1&alpn=h3#%5BOpenRay%5D%20%F0%9F%87%BA%F0%9F%87%B8US-364
+hysteria://dongtaiwang.com@62.210.28.175:24667?upmbps=11&downmbps=55&security=tls&sni=bing.com&insecure=1&alpn=h3#%5BOpenRay%5D%20%F0%9F%87%AB%F0%9F%87%B7FR-123
+hysteria://dongtaiwang.com@62.210.124.132:24667?upmbps=11&downmbps=55&security=tls&sni=bing.com&insecure=1&alpn=h3#%5BOpenRay%5D%20%F0%9F%87%AB%F0%9F%87%B7FR-121
+hysteria://dongtaiwang.com@137.175.82.41:20022?upmbps=11&downmbps=55&security=tls&sni=bing.com&insecure=1&alpn=h3#%5BOpenRay%5D%20%F0%9F%87%BA%F0%9F%87%B8US-586
+hysteria://dongtaiwang.com@137.175.82.42:20022?upmbps=20&downmbps=20&security=tls&sni=bing.com&insecure=1&alpn=h3#0065 | 🇺🇸 United States | [860ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hysteria://dongtaiwang.com@137.175.82.43:20022?upmbps=20&downmbps=20&security=tls&sni=bing.com&insecure=1&alpn=h3#%5BOpenRay%5D%20%F0%9F%87%BA%F0%9F%87%B8US-474
+hysteria://dongtaiwang.com@137.175.82.43:443?upmbps=20&downmbps=20&security=tls&sni=bing.com&insecure=1&alpn=h3#%F0%9F%87%BA%F0%9F%87%B8_US_%E7%BE%8E%E5%9B%BD_IPV4
+hysteria://dongtaiwang.com@137.175.82.44:20022?upmbps=11&downmbps=55&security=tls&insecure=1&alpn=h3#%5BOpenRay%5D%20%F0%9F%87%BA%F0%9F%87%B8US-787
+hysteria://dongtaiwang.com@137.175.82.44:20022?upmbps=11&downmbps=55&security=tls&sni=bing.com&insecure=1&alpn=h3#%5BOpenRay%5D%20%F0%9F%87%BA%F0%9F%87%B8US-140
+hysteria://dongtaiwang.com@137.175.82.44:443?upmbps=11&downmbps=55&security=tls&sni=bing.com&insecure=1&alpn=h3#%F0%9F%87%BA%F0%9F%87%B8_US_%E7%BE%8E%E5%9B%BD_IPV4%20(2)
+hysteria://163.172.117.163:36699?alpn=h3&auth=dongtaiwang.com&downmbps=55&password=dongtaiwang.com&servername=bing.com&insecure=1&peer=bing.com&sub_tag=P002-260618&upmbps=11&udp=true#%F0%9F%87%AB%F0%9F%87%B7FR_1%7C387KB%2Fs%7CP002-260618
+hysteria://dongtaiwang.com@163.172.117.163:36699?upmbps=11&downmbps=55&security=tls&sni=bing.com&insecure=1&alpn=h3#%5BOpenRay%5D%20%F0%9F%87%AB%F0%9F%87%B7FR-128
+hysteria://198.200.57.142:22335/?insecure=1&auth=github.com/Alvin9999-newpac/fanqiang&upmbps=11&downmbps=55&alpn=h3#%5BOpenRay%5D%20%F0%9F%87%BA%F0%9F%87%B8US-381
+hysteria://github.com%2FAlvin9999-newpac%2Ffanqiang@198.200.57.142:22335?upmbps=11&downmbps=55&security=tls&sni=bing.com&insecure=1&alpn=h3#%5BOpenRay%5D%20%F0%9F%87%BA%F0%9F%87%B8US-1064
+hysteria://198.200.57.142:22335?alpn=h3&auth_str=github.com%2FAlvin9999-newpac%2Ffanqiang&downmbps=55&obfsParam=&insecure=1&peer=198.200.57.142&sub_tag=M003-260806&upmbps=11&udp=true&disable_sni=true#0121 | 🇺🇸 United States | [1359ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hysteria://198.200.57.142:22335?insecure=1&auth=github.com/Alvin9999-newpac/fanqiang&upmbps=11&downmbps=55&alpn=h3#0109 | 🇺🇸 United States | [1274ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hysteria://62.210.124.132:24667?alpn=h3&auth=dongtaiwang.com&downmbps=55&protocol=udp&insecure=1&upmbps=11&x_toolall-mihomo=true&udp=true#0001 | 🇫🇷 France | [208ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hysteria://62.210.124.132:24667?alpn=h3&auth_str=dongtaiwang.com&downmbps=55&obfsParam=&protocol=udp&insecure=1&peer=62.210.124.132&sub_tag=K001-260618&upmbps=11&udp=true&disable_sni=true#0030 | 🇫🇷 France | [243ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hysteria://62.210.28.175:24667?alpn=h3&auth=dongtaiwang.com&downmbps=55&password=dongtaiwang.com&servername=bing.com&insecure=1&peer=bing.com&sub_tag=R002-260618&upmbps=11&x_toolall-mihomo=true&udp=true#0051 | 🇫🇷 France | [278ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hysteria://62.210.70.191:24667?alpn=h3&auth=dongtaiwang.com&auth_str=dongtaiwang.com&downmbps=50&insecure=1&sub_tag=P002-260618&upmbps=10&udp=true#0009 | 🇫🇷 France | [220ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hysteria://62.210.70.191:24667?alpn=h3&auth=dongtaiwang.com&downmbps=55%20Mbps&protocol=udp&insecure=1&peer=bing.com&sub_tag=P002-260618&upmbps=11%20Mbps&udp=true#0037 | 🇫🇷 France | [246ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hysteria://62.210.70.191:24667?alpn=h3&auth_str=dongtaiwang.com&downmbps=50&obfsParam=&insecure=1&peer=62.210.70.191&upmbps=10&udp=true&disable_sni=true#0023 | 🇫🇷 France | [239ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
